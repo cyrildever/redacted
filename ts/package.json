@@ -1,6 +1,6 @@
 {
   "name": "redacted-ts",
-  "version": "1.0.14",
+  "version": "1.0.15",
   "description": "Redacting classified documents",
   "main": "dist/lib/src/typescript/index.js",
   "types": "dist/lib/src/typescript/index.d.ts",
@@ -31,7 +31,7 @@
   },
   "homepage": "https://github.com/cyrildever/redacted#readme",
   "dependencies": {
-    "feistel-cipher": "^1.6.2"
+    "feistel-cipher": "^1.6.3"
   },
   "peerDependencies": {
     "blakejs": "^1.2.1",
@@ -45,11 +45,11 @@
     "@eslint/js": "^9.39.5",
     "@types/chai": "^5.2.3",
     "@types/mocha": "^10.0.10",
-    "@types/node": "^26.5.1",
-    "@typescript-eslint/eslint-plugin": "^8.70.0",
-    "@typescript-eslint/parser": "^8.70.0",
+    "@types/node": "^26.6.12",
+    "@typescript-eslint/eslint-plugin": "^8.76.0",
+    "@typescript-eslint/parser": "^8.76.0",
     "blakejs": "^1.2.1",
-    "chai": "^6.2.2",
+    "chai": "^6.3.0",
     "crypto-browserify": "^3.12.1",
     "esbuild": "^0.28.2",
     "eslint": "^9.39.5",
